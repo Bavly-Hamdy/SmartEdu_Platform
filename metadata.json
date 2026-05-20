@@ -1,0 +1,6 @@
+{
+  "name": "SmartEdu Platform",
+  "description": "AI-powered educational SaaS for generating exams and automated OCR grading of handwritten answers",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
